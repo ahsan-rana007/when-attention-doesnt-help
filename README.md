@@ -47,7 +47,7 @@ Original repository: https://github.com/Shafiya0101/aadmn-graph-rescoring
 
 ## Status
 
-Pre-publication — a manuscript based on this work is in preparation, and the source code is withheld pending publication (see [`code-availability.md`](aadmn-graph-rescoring/code-availability.md)). This work has also been submitted as a talk proposal to 2027 AI, Python, and computer-vision conferences and is awaiting decisions.
+Pre-publication — a manuscript based on this work is in preparation, and the source code is withheld pending publication (see [`code-availability.md`](aadmn-graph-rescoring/code-availability.md)). **Confirmed speaker presentation:** Voxel51 AI, ML and Computer Vision Meetup, online (Zoom), 22 April 2027, 18:00–20:00 Paris time. This work has also been submitted as a talk proposal to other 2027 AI, Python, and computer-vision conferences and is awaiting decisions there.
 
 ## Collaborators
 
